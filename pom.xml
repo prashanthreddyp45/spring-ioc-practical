@@ -15,11 +15,11 @@
     </properties>
 
     <dependencies>
+        <!-- Spring Framework -->
         <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-api</artifactId>
-            <version>5.11.0</version>
-            <scope>test</scope>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-context</artifactId>
+            <version>6.2.12</version>
         </dependency>
     </dependencies>
 

@@ -1,12 +1,19 @@
 package com.example;
 
-/**
- * Hello world!
- */
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
 public class App {
+
     public static void main(String[] args) {
-        orderRepository repository = new orderRepository();
-        orderService service = new orderService(repository);
+
+        ApplicationContext context =
+                new AnnotationConfigApplicationContext(AppConfig.class);
+
+        orderService service = context.getBean(orderService.class);
+
         service.placeOrder();
+
+        ((AnnotationConfigApplicationContext) context).close();
     }
 }
