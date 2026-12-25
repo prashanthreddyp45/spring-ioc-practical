@@ -9,9 +9,10 @@ public class App {
         AnnotationConfigApplicationContext context =
                 new AnnotationConfigApplicationContext(AppConfig.class);
 
-        orderService service = context.getBean(orderService.class);
+        ScopeDemo obj1 = context.getBean(ScopeDemo.class);
+        ScopeDemo obj2 = context.getBean(ScopeDemo.class);
 
-        service.placeOrder();
+        System.out.println(obj1 == obj2);
 
         context.close();
     }
